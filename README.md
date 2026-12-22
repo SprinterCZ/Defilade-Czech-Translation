@@ -4,7 +4,28 @@
 
 Čau veliteli! Když jsem v Defilade dostal za úkol obsadit vesnici, instruktor na mě uprostřed výcviku přepnul do angličtiny. I takové detaily jsem při testování češtiny postupně vychytával.
 
-**Stav vydání** · Instalátor zatím na GitHubu není ke stažení. Nexus Mods zařadil soubor do karantény při automatické bezpečnostní kontrole. Příčina zatím není potvrzená.
+## 📥 Stažení češtiny
+
+[![Download](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA_v1.0.0-2ea44f?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/tag/v1.0.0)
+
+**Installer Edition** | Windows 10/11 | 64bit | ZDARMA
+
+## 💾 Instalace
+
+1. Klikni na tlačítko DOWNLOAD výše.
+2. V sekci Assets najdeš archiv `Defilade_Cestina_CZ_1.0.0.zip`.
+3. Rozbal stažený archiv.
+4. Spusť instalační soubor EXE.
+5. Postupuj podle pokynů instalátoru.
+6. Hru spouštěj přes zástupce **Defilade CZ**.
+
+Steam musí být spuštěný. Python není potřeba.
+
+## 🔐 Bezpečnost a ověření souborů
+
+Součástí vydání je digitální podpis SprinterCZ a kontrolní součet SHA-256.
+
+Instalátor nemá certifikát Windows Authenticode, proto se může zobrazit upozornění na neznámého vydavatele.
 
 ## Co si zahraješ česky
 
