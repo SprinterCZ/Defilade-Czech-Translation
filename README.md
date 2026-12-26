@@ -6,15 +6,17 @@
 
 ## 📥 Stažení češtiny
 
-[![Download](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA_v1.0.0-2ea44f?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/tag/v1.0.0)
+[![Download](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA_v1.1.2-2ea44f?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.2/Defilade_Cestina_CZ_1.1.2.zip)
+
+[Podrobnosti vydání a podpis](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/tag/v1.1.2) · [Starší verze](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases)
 
 **Installer Edition** | Windows 10/11 | 64bit | ZDARMA
 
 ## 💾 Instalace
 
 1. Klikni na tlačítko DOWNLOAD výše.
-2. V sekci Assets najdeš archiv `Defilade_Cestina_CZ_1.0.0.zip`.
-3. Rozbal stažený archiv.
+2. Zavři hru. Pokud už máš starší češtinu, odinstaluj ji v **Nastavení Windows → Aplikace → Defilade – Čeština**.
+3. Rozbal stažený archiv `Defilade_Cestina_CZ_1.1.2.zip`.
 4. Spusť instalační soubor EXE.
 5. Postupuj podle pokynů instalátoru.
 6. Hru spouštěj přes zástupce **Defilade CZ**.
@@ -41,10 +43,10 @@ Zvuk zůstává původní. Některé texty se ještě můžou objevit anglicky.
 
 | | Testovaná verze |
 |---|---|
-| Čeština | 1.0.0 |
-| [Defilade na Steamu](https://store.steampowered.com/app/5246700/) | 0.1.261 · sestavení 27568766 |
+| Čeština | 1.1.2 |
+| [Defilade na Steamu](https://store.steampowered.com/app/5246700/) | 0.1.277 · sestavení 27690032 |
 | Systém | Windows 10 nebo 11 x64 s .NET Frameworkem 4.8 |
-| Volné místo | Alespoň 6,7 GB na disku s profilem Windows |
+| Volné místo | Alespoň 7,5 GB na disku s profilem Windows |
 
 Čeština používá samostatnou kopii hry. Spouští se přes zástupce **Defilade CZ** se zapnutým Steamem. Tlačítko **Hrát** ve Steamu spouští původní verzi. Obě kopie sdílejí nastavení a uložené pozice.
 
