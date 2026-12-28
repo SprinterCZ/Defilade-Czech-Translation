@@ -20,10 +20,9 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 | Platforma | Steam |
 | Operační systém | Windows 10/11 x64 |
 | Autor | SprinterCZ |
-| Cena | ZDARMA |
+
 
 ---
-
 ## 📥 Který soubor mám stáhnout?
 ### 🇨🇿 STÁHNOUT ČESKOU LOKALIZACI
 
