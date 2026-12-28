@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" width="100%" alt="Defilade – Česká lokalizace by SprinterCZ">
+</p>
 # 🇨🇿 Defilade – Česká lokalizace 1.1.3
 
 ## 🚀 Nově přímo přes Steam!
