@@ -25,6 +25,15 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 ---
 
 ## 📥 Který soubor mám stáhnout?
+### 🇨🇿 STÁHNOUT ČESKOU LOKALIZACI
+
+[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/⬇_STÁHNOUT_ČEŠTINU-1.1.3-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.3/Defilade_Cestina_Steam_1.1.3.zip)
+
+**Velikost: 3,07 MB • Windows 10/11 • Steam**
+
+[📖 Návod na Steamu](https://steamcommunity.com/sharedfiles/filedetails/?id=3860634593) | [📦 Všechna vydání](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases) | [🐞 Nahlásit chybu](https://github.com/SprinterCZ/Defilade-Czech-Translation/issues)
+
+
 
 ### ✅ Defilade_Cestina_Steam_1.1.3.zip
 
