@@ -111,6 +111,14 @@ Na překladu průběžně pracuji a budu jej přizpůsobovat dalším verzím hr
 
 ---
 
+## 🇨🇿 Autor projektu
+
+Autorem české lokalizace a nástroje **SMART INSTALLER** je **SprinterCZ**.
+
+Češtinu vytvářím ve svém volném čase a poskytuji ji české herní komunitě zcela zdarma.
+
+Prosím o respektování mé práce a při sdílení o uvedení autora a odkazu na tento GitHub.
+
 ❤️ Děkuji všem za podporu a zpětnou vazbu.
 
-**SprinterCZ 🇨🇿**
+**© 2026 SprinterCZ**
