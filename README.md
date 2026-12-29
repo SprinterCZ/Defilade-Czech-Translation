@@ -4,7 +4,7 @@
 
 # 🇨🇿 Defilade čeština | Defilade Czech Translation
 
-**Verze 1.1.4** · Aktualizováno 29. 12. v 8:00
+**Verze 1.1.5** · Aktualizováno 29. 12. v 19:15:00
 
   
 ## Doplňující info .. Kdyby vám defender nebo jiný antivirový program vyhodil že se jedná o vir , nebojte .. Dejte si vyjímku do  programu a klidně dále stahujte a hrajte :) Není se čeho bát  :-) 
@@ -21,21 +21,23 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 
 | Informace | Hodnota |
 |---|---|
-| Verze češtiny | 1.1.4 |
-| Verze hry | 0.1.281 |
-| Steam Build | 27745943 |
-| Velikost ZIP | 3,07 MB |
-| Počet položek slovníku | 13 248 |
+| Verze češtiny | 1.1.5 |
+| Verze hry | 0.1.283 |
+| Steam Build | 27764010 |
+| Velikost ZIP | 3,08 MB |
+| Počet položek slovníku | 13 340 |
 | Platforma | Steam |
 | Operační systém | Windows 10/11 x64 |
 | Autor | SprinterCZ |
 
+---
 
 ---
 ## 📥 Který soubor mám stáhnout?
 ### 🇨🇿 STÁHNOUT ČESKOU LOKALIZACI
 
-[![STÁHNOUT ČEŠTINU][![Download](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA_v1.1.4-2ea44f?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.4/Defilade_Cestina_Steam_1.1.4.zip)
+[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA%20V1.1.5-brightgreen?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.5/Defilade_Cestina_Steam_1.1.5.zip)
+
 
 **Velikost: 3,07 MB • Windows 10/11 • Steam**
 
@@ -43,7 +45,7 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 
 
 
-### ✅ Defilade_Cestina_Steam_1.1.4.zip
+### ✅ **Defilade_Cestina_Steam_1.1.5.zip**
 
 **Tento soubor obsahuje vše potřebné k instalaci češtiny.**
 
