@@ -1,7 +1,7 @@
 <p align="center">
   <img src="banner.png" width="100%" alt="Defilade – Česká lokalizace by SprinterCZ">
 </p>
-# 🇨🇿 Defilade – Česká lokalizace 1.1.3
+# 🇨🇿 Defilade – Česká lokalizace 1.1.4 - PROBĚHL UPDATE 29.12- 8:00
 
 ## 🚀 Nově přímo přes Steam!
 
@@ -15,9 +15,9 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 
 | Informace | Hodnota |
 |---|---|
-| Verze češtiny | 1.1.3 |
-| Verze hry | 0.1.277 |
-| Steam Build | 27690032 |
+| Verze češtiny | 1.1.4 |
+| Verze hry | 0.1.281 |
+| Steam Build | 27745943 |
 | Velikost ZIP | 3,07 MB |
 | Počet položek slovníku | 13 248 |
 | Platforma | Steam |
@@ -29,7 +29,7 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 ## 📥 Který soubor mám stáhnout?
 ### 🇨🇿 STÁHNOUT ČESKOU LOKALIZACI
 
-[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/⬇_STÁHNOUT_ČEŠTINU-1.1.3-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.3/Defilade_Cestina_Steam_1.1.3.zip)
+[![STÁHNOUT ČEŠTINU][![Download](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA_v1.1.4-2ea44f?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.4/Defilade_Cestina_Steam_1.1.4.zip)
 
 **Velikost: 3,07 MB • Windows 10/11 • Steam**
 
@@ -37,7 +37,7 @@ Nová generace české lokalizace přináší jednodušší instalaci, výraznou
 
 
 
-### ✅ Defilade_Cestina_Steam_1.1.3.zip
+### ✅ Defilade_Cestina_Steam_1.1.4.zip
 
 **Tento soubor obsahuje vše potřebné k instalaci češtiny.**
 
