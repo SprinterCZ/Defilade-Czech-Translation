@@ -4,7 +4,7 @@
 # 🇨🇿 Defilade – Česká lokalizace 1.1.4 - PROBĚHL UPDATE 29.12- 8:00
 
   
-## Když vám defender nebo jiná antivir.ochrana vyhodí že se jedná o virus .. Tak se ničeho nebojte .. Nejedná se o vir ale o planý poplach ! Můžete být naprosto v klidu a užívat si češtinu :-) 
+## Doplňující info .. Kdyby vám defender nebo jiný antivirový program vyhodil že se jedná o vir , nebojte .. Dejte si vyjímku do  programu a klidně dále stahujte a hrajte :) Není se čeho bát  :-) 
 
 ## 🚀 Nově přímo přes Steam!
 
