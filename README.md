@@ -1,7 +1,10 @@
 <p align="center">
   <img src="banner.png" width="100%" alt="Defilade – Česká lokalizace by SprinterCZ">
 </p>
-# 🇨🇿 Defilade – Česká lokalizace 1.1.4 - PROBĚHL UPDATE 29.12- 8:00
+
+# 🇨🇿 Defilade čeština | Defilade Czech Translation
+
+**Verze 1.1.4** · Aktualizováno 29. 12. v 8:00
 
   
 ## Doplňující info .. Kdyby vám defender nebo jiný antivirový program vyhodil že se jedná o vir , nebojte .. Dejte si vyjímku do  programu a klidně dále stahujte a hrajte :) Není se čeho bát  :-) 
