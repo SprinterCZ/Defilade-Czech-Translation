@@ -4,7 +4,7 @@
 
 # 🇨🇿 Defilade čeština | Defilade Czech Translation
 
-**Verze 1.1.5** · Aktualizováno 29. 12. 2026
+**Verze 1.1.6** · Aktualizováno 1. 1. 2027 ve 23:00 
 
 Čau veliteli! 👋
 
@@ -20,13 +20,13 @@ Mým cílem je, aby sis mohl užít Defilade v češtině, rozuměl jednotlivým
 
 ## 📥 Stáhnout českou lokalizaci
 
-[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA%20V1.1.5-brightgreen?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.5/Defilade_Cestina_Steam_1.1.5.zip)
+[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA%20V1.1.6-brightgreen?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.6/Defilade_Cestina_Steam_1.1.6.zip)
 
-**Velikost: 3,08 MB • Windows 10/11 • Steam • ZDARMA**
+**Velikost: 3,09 MB • Windows 10/11 • Steam • ZDARMA**
 
-[📖 Návod na Steamu](https://steamcommunity.com/sharedfiles/filedetails/?id=3860634593) | [📦 Všechna vydání](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases) | [📸 Galerie](https://github.com/SprinterCZ/Defilade-Czech-Translation/tree/main/In%20game%20images) | [🐞 Nahlásit chybu](https://github.com/SprinterCZ/Defilade-Czech-Translation/issues)
+[📖 Návod na Steamu](https://steamcommunity.com/sharedfiles/filedetails/?id=3860634593) | [📦 Všechna vydání](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases) | [📸 Galerie](https://github.com/SprinterCZ/Defilade-Czech-Translation/tree/main/In%20game%20images) | 
 
-### ✅ Defilade_Cestina_Steam_1.1.5.zip
+### ✅ Defilade_Cestina_Steam_1.1.6.zip
 
 Tento soubor obsahuje vše potřebné k instalaci češtiny.
 
@@ -54,11 +54,11 @@ Instalátor stahuj vždy z oficiálního GitHubu tohoto projektu.
 
 | Informace | Hodnota |
 |---|---|
-| Verze češtiny | 1.1.5 |
-| Verze hry | 0.1.283 |
-| Steam Build | 27764010 |
-| Velikost ZIP | 3,08 MB |
-| Počet položek slovníku | 13 340 |
+| Verze češtiny | 1.1.6 |
+| Verze hry | 0.1.287 |
+| Steam Build | 27839213 |
+| Velikost ZIP | 3,09 MB |
+| Počet položek slovníku | 13 487 |
 | Platforma | Steam |
 | Operační systém | Windows 10/11 x64 |
 | Instalátor | Smart Installer |
@@ -67,17 +67,13 @@ Instalátor stahuj vždy z oficiálního GitHubu tohoto projektu.
 
 ---
 
-## 🆕 Co je nového ve verzi 1.1.5?
+## 🆕 Co je nového ve verzi 1.1.6?
 
-- Podpora nejnovějšího sestavení Defilade 0.1.283.
-- Překlad všech 22 bodů zveřejněných v aktualizaci.
-- Překlad změn chování umělé inteligence vojáků.
-- Překlad změn bojů v budovách a na střechách.
-- Doplnění nového nastavení obtížnosti.
-- Aktualizace rozsahu obtížnosti od 25 do 400 %.
-- Překlad změn vozidel, dělostřelectva a protivzdušné obrany.
-- Aktualizace kompatibility Smart Installeru.
-- Podpora aktualizace z předchozí verze bez odinstalace.
+- Podpora Defilade 0.1.287 na Steamu s přepracovanými tunely povstalců a úpravami dronů.
+- Doplněné povely **VŠICHNI DOLŮ**, **ZPĚT NA POVRCH** a **DO OŠETŘOVNY**.
+- Nové popisky pro výstup z tunelu, tunelovou nálož a úkryt.
+- Překlad všech 60 bodů zveřejněných v [poznámkách na Steamu](https://store.steampowered.com/news/app/5246700/view/268690734545112906?l=czech), včetně oprav pádů a zamrzání hry.
+- Slovník má 13 487 položek včetně variant zápisu. Oproti verzi 1.1.5 přibylo 147 položek.
 
 ---
 
@@ -133,11 +129,11 @@ Nemusíš vytvářet druhou kopii hry ani používat samostatný český spoušt
 
 ## 🛠️ Jak nainstalovat češtinu?
 
-1. Stáhni soubor **Defilade_Cestina_Steam_1.1.5.zip**.
+1. Stáhni soubor **Defilade_Cestina_Steam_1.1.6.zip**.
 2. Rozbal celý archiv do samostatné složky mimo adresář hry.
 3. Ukonči Defilade.
 4. Nech spuštěný Steam a dokonči případné aktualizace hry.
-5. Spusť **SmartInstallerSteam_1.1.5.exe**.
+5. Spusť **SmartInstallerSteam_1.1.6.exe**.
 6. Zkontroluj správnost nalezené složky hry.
 7. Klikni na **Nainstalovat**.
 8. Dokonči instalaci.
@@ -164,23 +160,6 @@ Pokud už používáš Smart Installer pro Steam, nemusíš předchozí podporov
 7. Po dokončení spusť hru přes Steam.
 
 Pokud pro aktuální sestavení hry ještě není dostupná kompatibilní čeština, bude potřeba počkat na nové vydání.
-
----
-
-## ⚠️ Přechod ze staré češtiny
-
-Tato část se týká pouze hráčů, kteří používali původní českou verzi se samostatnou kopií hry a zástupcem **Defilade CZ**.
-
-Starou instalaci můžeš odebrat následujícím způsobem.
-
-1. Otevři Nastavení Windows.
-2. Vyber Aplikace → Nainstalované aplikace.
-3. Vyhledej Defilade – Čeština (SprinterCZ).
-4. Klikni na Odinstalovat.
-
-**Původní hru ve Steamu neodinstalovávej!**
-
-Odstraněním staré české kopie můžeš získat zpět několik GB volného místa.
 
 ---
 
@@ -274,5 +253,6 @@ Práva k původní hře a použitým komponentám třetích stran náleží jeji
 </p>
 
 <p align="center">
-  <b>© 2026 SprinterCZ | Opavské češtiny</b>
+  <b>© 2026–2027 SprinterCZ | Opavské češtiny</b>
 </p>
+
