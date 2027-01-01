@@ -4,7 +4,7 @@
 
 # 🇨🇿 Defilade čeština | Defilade Czech Translation
 
-**Verze 1.1.6** · Aktualizováno 1. 1. 2027 ve 23:00 
+**Verze 1.1.7** · Aktualizováno 2. 1. 2027 v 0:45 
 
 Čau veliteli! 👋
 
@@ -20,13 +20,13 @@ Mým cílem je, aby sis mohl užít Defilade v češtině, rozuměl jednotlivým
 
 ## 📥 Stáhnout českou lokalizaci
 
-[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA%20V1.1.6-brightgreen?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.6/Defilade_Cestina_Steam_1.1.6.zip)
+[![STÁHNOUT ČEŠTINU](https://img.shields.io/badge/DOWNLOAD-ČEŠTINA%20V1.1.7-brightgreen?style=for-the-badge&logo=github)](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases/download/v1.1.7/Defilade_Cestina_Steam_1.1.7.zip)
 
 **Velikost: 3,09 MB • Windows 10/11 • Steam • ZDARMA**
 
-[📖 Návod na Steamu](https://steamcommunity.com/sharedfiles/filedetails/?id=3860634593) | [📦 Všechna vydání](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases) | [📸 Galerie](https://github.com/SprinterCZ/Defilade-Czech-Translation/tree/main/In%20game%20images) | 
+[📖 Návod na Steamu](https://steamcommunity.com/sharedfiles/filedetails/?id=3860634593) | [📦 Všechna vydání](https://github.com/SprinterCZ/Defilade-Czech-Translation/releases) | [📸 Galerie](https://github.com/SprinterCZ/Defilade-Czech-Translation/tree/main/In%20game%20images) | [🐞 Nahlásit chybu](https://github.com/SprinterCZ/Defilade-Czech-Translation/issues)
 
-### ✅ Defilade_Cestina_Steam_1.1.6.zip
+### ✅ Defilade_Cestina_Steam_1.1.7.zip
 
 Tento soubor obsahuje vše potřebné k instalaci češtiny.
 
@@ -54,11 +54,11 @@ Instalátor stahuj vždy z oficiálního GitHubu tohoto projektu.
 
 | Informace | Hodnota |
 |---|---|
-| Verze češtiny | 1.1.6 |
+| Verze češtiny | 1.1.7 |
 | Verze hry | 0.1.287 |
 | Steam Build | 27839213 |
 | Velikost ZIP | 3,09 MB |
-| Počet položek slovníku | 13 487 |
+| Počet položek slovníku | 13 642 |
 | Platforma | Steam |
 | Operační systém | Windows 10/11 x64 |
 | Instalátor | Smart Installer |
@@ -67,13 +67,17 @@ Instalátor stahuj vždy z oficiálního GitHubu tohoto projektu.
 
 ---
 
-## 🆕 Co je nového ve verzi 1.1.6?
+## 🆕 Co je nového ve verzi 1.1.7?
 
-- Podpora Defilade 0.1.287 na Steamu s přepracovanými tunely povstalců a úpravami dronů.
-- Doplněné povely **VŠICHNI DOLŮ**, **ZPĚT NA POVRCH** a **DO OŠETŘOVNY**.
-- Nové popisky pro výstup z tunelu, tunelovou nálož a úkryt.
-- Překlad všech 60 bodů zveřejněných v [poznámkách na Steamu](https://store.steampowered.com/news/app/5246700/view/268690734545112906?l=czech), včetně oprav pádů a zamrzání hry.
-- Slovník má 13 487 položek včetně variant zápisu. Oproti verzi 1.1.5 přibylo 147 položek.
+- Opravy generátoru map, tunelů, budov spojenců a zdravotníků pro Defilade 0.1.287.
+- V generátoru map najdeš **Prostředí** místo „Biom“. U jezer a řek se opravují tvary číslovek. Kde hra neposkytuje kontext, zobrazí se číslice.
+- Souhrn mapy ve Frontách nově překládá i řádky psané velkými písmeny. Kód mapy se nemění.
+- Přibyl český popis režimu **Sledovat bitvu AI**.
+- Povstalci mají upravené názvy podzemních staveb a pokyny pro hloubení tunelů.
+- Doplnil jsem názvy spojeneckého velitelství, předsunuté základny, kasáren a stanoviště. Upravil jsem také hlášky na kartách a nápovědu k výcviku.
+- Slovník má **13 642 položek** včetně variant zápisu. Oproti verzi 1.1.6 přibylo 155 položek a 33 původních se změnilo.
+
+Instalátor prošel 91 automatickými kontrolami včetně aktualizace z 1.1.6. Vybrané texty jsem ověřil v izolovaném testu v Godotu. Zobrazení v probíhající bitvě ještě čeká na kontrolu.
 
 ---
 
@@ -129,11 +133,11 @@ Nemusíš vytvářet druhou kopii hry ani používat samostatný český spoušt
 
 ## 🛠️ Jak nainstalovat češtinu?
 
-1. Stáhni soubor **Defilade_Cestina_Steam_1.1.6.zip**.
+1. Stáhni soubor **Defilade_Cestina_Steam_1.1.7.zip**.
 2. Rozbal celý archiv do samostatné složky mimo adresář hry.
 3. Ukonči Defilade.
 4. Nech spuštěný Steam a dokonči případné aktualizace hry.
-5. Spusť **SmartInstallerSteam_1.1.6.exe**.
+5. Spusť **SmartInstallerSteam_1.1.7.exe**.
 6. Zkontroluj správnost nalezené složky hry.
 7. Klikni na **Nainstalovat**.
 8. Dokonči instalaci.
@@ -255,4 +259,3 @@ Práva k původní hře a použitým komponentám třetích stran náleží jeji
 <p align="center">
   <b>© 2026–2027 SprinterCZ | Opavské češtiny</b>
 </p>
-
